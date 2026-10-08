@@ -81,11 +81,11 @@ Teaching
 
 Awards and Honors
 -----
+- Zhongguancun Laboratory Scholarship. Zhongguancun National Laboratory, 2025 and 2026.
 - Outstanding Student Cadre. Tsinghua University, 2026.
-- Model Student. Tsinghua University, 2026.
+- Merit Student. Tsinghua University, 2026.
 - Comprehensive Excellence Award. Tsinghua University, 2021, 2024, and 2025.
 - NeurIPS Scholar Award. NeurIPS Foundation, 2025.
-- Zhongguancun Laboratory Scholarship. Zhongguancun National Laboratory, 2025.
 - Valedictorian. School of Economics and Management, Tsinghua University, 2023.
 - Outstanding Graduate. Department of Computer Science and Technology, Tsinghua University, 2023.
 - Technological Innovation Award. Tsinghua University, 2022.
