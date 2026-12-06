@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am currently a 4th-year Ph.D. student in the Department of Computer Science and Technology, Tsinghua University, NASP Lab, advised by Prof. [Dan Li](https://nasp.cs.tsinghua.edu.cn/lidan.html). I also receive academic training at Zhongguancun Laboratory, advised by Dr. [Li Chen](https://li-ch.github.io/resume/) (Associate Researcher) and Dr. [Xizheng Wang](https://wxzisk.github.io) (Assistant Researcher).
+I am currently a 4th-year Ph.D. student in the Department of Computer Science and Technology, Tsinghua University, advised by Prof. [Dan Li](https://nasp.cs.tsinghua.edu.cn/lidan.html). I also receive academic training at Zhongguancun Laboratory, advised by Dr. [Li Chen](https://li-ch.github.io/resume/) (Associate Researcher) and Dr. [Xizheng Wang](https://wxzisk.github.io) (Assistant Researcher). I am now a research intern at ByteDance Seed.
 
 My research interests fall on Machine Learning System (MLSys) and AI for Network Operations (AIOps) . My recent focus centers on multi-agent system, including efficient agent post-training paradigms and their usage in networking scenarios. 
 
@@ -62,6 +62,8 @@ Education
 
 Experience
 ------
+- Z. AI.
+  - Research Intern in AutoGLM, where I worked on Reinforcement Learning Infrastructure and a general LLM-native platform for post-training, Jun 2025 to November 2026. 
 - Tsinghua University Student Supercomputing Team
   - Team member of [THUSCC](https://sc.team), winning [SC21 SCC](https://sc21.supercomputing.org/program/studentssc/student-cluster-competition/index.html) champion, focusing on GPU computing tasks, Jun 2021 to May 2023. 
 - University of California, Berkeley
@@ -81,6 +83,8 @@ Teaching
 
 Awards and Honors
 -----
+- National Scholarship. MoE of PRC, 2026.
+- Top Reviewer. NeurIPS, 2026.
 - Zhongguancun Laboratory Scholarship. Zhongguancun National Laboratory, 2025 and 2026.
 - Outstanding Student Cadre. Tsinghua University, 2026.
 - Merit Student. Tsinghua University, 2026.
