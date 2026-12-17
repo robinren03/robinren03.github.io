@@ -24,7 +24,7 @@ Transcending Cost-Quality Tradeoff in Agent Serving via Session-Awareness [<i cl
 **[NeurIPS 2025]**. _The Thirty-Ninth Annual Conference on Neural Information Processing Systems, 2025_.
 
 REVIBE: Quantitatively Evaluating Multi-Agent Vibe Coding on Real-World Software Tasks [<i class="fas fa-file-pdf fa-lg"></i>](https://openreview.net/pdf?id=yKl61xcIit)\
-**Yanyu Ren**\^, Yunfeng Bai\^, Xizheng Wang, Li Chen, Dan Li.          [\^ Equal Contribution]\
+**Yanyu Ren**^, Yunfeng Bai^, Xizheng Wang, Li Chen, Dan Li.          [^ Equal Contribution]\
 **[ICLR 2027]**. _The Fifteenth International Conference on Learning Representations, 2027_.
 
 Towards Automatic Network Diagram Comprehension [<i class="fas fa-file-pdf fa-lg"></i>](https://ieeexplore.ieee.org/document/11192381)\
