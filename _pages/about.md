@@ -23,11 +23,15 @@ Transcending Cost-Quality Tradeoff in Agent Serving via Session-Awareness [<i cl
 **Yanyu Ren**, Li Chen, Dan Li, Xizheng Wang, Zhiyuan Wu, Yukai Miao, Yu Bai.\
 **[NeurIPS 2025]**. _The Thirty-Ninth Annual Conference on Neural Information Processing Systems, 2025_.
 
+REVIBE: Quantitatively Evaluating Multi-Agent Vibe Coding on Real-World Software Tasks [<i class="fas fa-file-pdf fa-lg"></i>](https://openreview.net/pdf?id=yKl61xcIit)\
+**Yanyu Ren**\^, Yunfeng Bai\^, Xizheng Wang, Li Chen, Dan Li.          [\^ Equal Contribution]\
+**[ICLR 2027]**. _The Fifteenth International Conference on Learning Representations, 2027_.
+
 Towards Automatic Network Diagram Comprehension [<i class="fas fa-file-pdf fa-lg"></i>](https://ieeexplore.ieee.org/document/11192381)\
 **Yanyu Ren**, Yukai Miao, Li Chen, Dan Li, Xizheng Wang, Yu Bai, Zhiyuan Wu, Fei Long.\
 **[ICNP 2025]**. _The 33rd IEEE International Conference on Network Protocols, 2025_.
 
-SCALECUA : Scaling Computer Use Agents with Verifiable Task Synthesis and Efficient Online RL\
+SCALECUA : Scaling Computer Use Agents with Verifiable Task Synthesis and Efficient Online RL [<i class="fas fa-file-pdf fa-lg"></i>](https://openreview.net/pdf?id=euINf9lQ7V)\
 Bowen Lv, Xiao Liu, **Yanyu Ren**, Hanyu Lai, Bohao Jing, Hanchen Zhang, Yanxiao Zhao, Shuntian Yao, Jie Tang, Yuxiao Dong.\
 **[NeurIPS 2026]**. _The Fortieth Annual Conference on Neural Information Processing Systems, 2026_.
 
@@ -63,7 +67,7 @@ Education
 Experience
 ------
 - Z. AI.
-  - Research Intern in AutoGLM, where I worked on Reinforcement Learning Infrastructure and a general LLM-native platform for post-training, Jun 2025 to November 2026. 
+  - Research Intern in AutoGLM, where I worked on Reinforcement Learning Infrastructure and a general LLM-native platform for post-training, Jun 2025 to Nov 2026. 
 - Tsinghua University Student Supercomputing Team
   - Team member of [THUSCC](https://sc.team), winning [SC21 SCC](https://sc21.supercomputing.org/program/studentssc/student-cluster-competition/index.html) champion, focusing on GPU computing tasks, Jun 2021 to May 2023. 
 - University of California, Berkeley
